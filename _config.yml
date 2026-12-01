@@ -37,14 +37,12 @@ remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 
 plugins:
   - jekyll-include-cache
+  - jekyll-feed
 
 minimal_mistakes_skin: "dark" # "default", "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 atom_feed:
   hide: true
-
-plugins:
-  - jekyll-feed
 
 include: ["_pages"]
 
