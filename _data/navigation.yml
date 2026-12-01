@@ -1,0 +1,7 @@
+main:
+  - title: "Home"
+    url: /
+  - title: "Career"
+    url: /career/
+  - title: "About"
+    url: /about/
